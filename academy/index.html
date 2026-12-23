@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Sec+ GRC" />
+  <title>Sec+ & GRC Executive Academy</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2544'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%2360a5fa' font-family='Arial' font-weight='900' font-size='28'%3ESG%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%230f2544'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' fill='%2360a5fa' font-family='Arial' font-weight='900' font-size='78'%3ESG%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="enhancements.css" />
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#1d4ed8">
+</head>
+<body>
+  <div id="app-shell">
+    <aside id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">SG</div>
+        <div>
+          <div class="brand-title">Sec+ &amp; GRC</div>
+          <div class="brand-sub">Executive Academy</div>
+        </div>
+      </div>
+      <nav class="nav-menu">
+        <button class="nav-item active" data-view="dashboard"><span>📊</span> Dashboard</button>
+        <button class="nav-item" data-view="curriculum"><span>📚</span> Curriculum (SY0-701 + GRC)</button>
+        <button class="nav-item" data-view="acronyms"><span>🔤</span> Acronyms &amp; Glossary Lab</button>
+        <button class="nav-item" data-view="flashcards"><span>🗂️</span> Spaced Flashcards</button>
+        <button class="nav-item" data-view="pbq"><span>🧩</span> PBQ Practical Labs</button>
+        <button class="nav-item" data-view="grc-workspace"><span>🛡️</span> GRC Workspace (Risk &amp; NCA)</button>
+        <button class="nav-item" data-view="policy"><span>📄</span> Policy Generator</button>
+        <button class="nav-item" data-view="exam"><span>⏱️</span> Exam Simulator</button>
+        <button class="nav-item" data-view="mistakes"><span>🎯</span> Mistakes Bank <span id="nav-mistakes-badge" class="pill">0</span></button>
+        <button class="nav-item" data-view="roadmap"><span>🗓️</span> 6-Month Roadmap</button>
+        <button class="nav-item" data-view="certificates"><span>🏆</span> Certificates</button>
+        <button class="nav-item" data-view="settings"><span>⚙️</span> Settings &amp; Backup</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="rank-box">
+          <div class="rank-row"><span id="sb-rank">Cadet</span><span id="sb-xp">0 XP</span></div>
+          <div class="progress-bar"><div id="sb-xp-bar" class="progress-fill" style="width:0%"></div></div>
+          <div class="streak-line">🔥 Streak: <strong id="sb-streak">1</strong> day(s) &nbsp;|&nbsp; ⏱️ <strong id="sb-week-hrs">0.0</strong>/5h</div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="main-wrap">
+      <header id="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" id="btn-sidebar" aria-label="القائمة الجانبية">☰</button>
+          <button class="search-trigger" id="btn-cmdk">🔍 Quick Search… <kbd>⌘K</kbd></button>
+        </div>
+        <div class="topbar-right">
+          <div class="timer-widget" id="timer-widget">
+            <span id="timer-display">25:00</span>
+            <button class="mini-btn" id="btn-timer-toggle" aria-label="تشغيل المؤقت أو إيقافه">▶</button>
+            <button class="mini-btn" id="btn-timer-mode">25m</button>
+            <button class="mini-btn" id="btn-timer-reset" aria-label="إعادة ضبط المؤقت">↺</button>
+          </div>
+          <button class="icon-btn" id="btn-ar-peek" aria-label="عرض الترجمة">ع</button>
+          <button class="icon-btn" id="btn-font" aria-label="حجم الخط">A±</button>
+          <button class="icon-btn" id="btn-focus" aria-label="وضع التركيز">⛶</button>
+          <button class="icon-btn" id="btn-theme" aria-label="تبديل السمة">🌙</button>
+        </div>
+      </header>
+      <main id="content"></main>
+    </div>
+  </div>
+
+  <div id="term-popover" class="popover hidden" role="dialog">
+    <div class="pop-header">
+      <div><span id="pop-term" class="pop-term"></span> <span id="pop-domain" class="badge"></span></div>
+      <div class="pop-actions">
+        <button class="mini-btn" id="pop-speak" aria-label="نطق المصطلح">🔊</button>
+        <button class="mini-btn" id="pop-close" aria-label="إغلاق">✕</button>
+      </div>
+    </div>
+    <div id="pop-full" class="pop-full"></div>
+    <div id="pop-ar" class="pop-ar" dir="rtl"></div>
+    <div id="pop-desc" class="pop-desc"></div>
+  </div>
+
+  <div id="cmdk-modal" role="dialog" aria-modal="true" aria-label="البحث" class="modal hidden">
+    <div class="modal-card cmdk-card">
+      <input type="text" id="cmdk-input" placeholder="Search lessons, acronyms, GRC tools, NCA controls… (Esc to close)" autocomplete="off" />
+      <div id="cmdk-results" class="cmdk-results"></div>
+    </div>
+  </div>
+
+  <div id="cert-modal" role="dialog" aria-modal="true" aria-label="معاينة الشهادة" class="modal hidden">
+    <div class="modal-card cert-modal-card">
+      <div class="no-print cert-toolbar">
+        <strong>Certificate Preview</strong>
+        <div>
+          <button class="btn btn-primary" onclick="window.print()">🖨️ Print / Save PDF</button>
+          <button class="btn btn-ghost" onclick="App.closeCert()">Close</button>
+        </div>
+      </div>
+      <div id="cert-sheet" class="cert-sheet"></div>
+    </div>
+  </div>
+
+  <input type="file" id="import-file" accept=".json" style="display:none" />
+  <div id="toast-container"></div>
+
+  <script src="../firebase-config.js"></script>
+  <script type="module" src="../firebase-sync.js"></script>
+  <script src="security_hardening_core.js?v=10"></script>
+  <script src="data.js?v=10"></script>
+  <script src="extra_content.js?v=10"></script>
+  <script src="app.js?v=10"></script>
+  <script src="enhancements.js?v=10"></script>
+  <script src="career_hub.js?v=10"></script>
+  <template data-library-src="volumes_data.js?v=10"></template>
+  <script src="advanced_volumes_questions.js?v=10"></script>
+  <script src="pro_exam_bank_500.js?v=10"></script>
+  <template data-library-src="real_books_catalog.js?v=10"></template>
+  <script src="local_books_manifest.js?v=10"></script>
+  <script src="study_library.js?v=10"></script>
+  <script src="executive_bootcamp.js?v=10"></script>
+  <script src="pro_suite_5in1.js?v=10"></script>
+  <script src="energy_mastery_50k.js?v=10"></script>
+  <script src="faisal_storyline.js?v=10"></script>
+  <script src="ai_ml_coach.js?v=10"></script>
+  <script src="uni_academy_core.js?v=16"></script>
+  <script src="saas_upgrade_pack.js?v=16"></script>
+</body>
+</html>

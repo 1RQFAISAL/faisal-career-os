@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career OS — بورتفوليو ومتتبع التدريب التعاوني | Faisal Rakan</title>
+  <style>
+    :root {
+      --bg: #0b1220; --card: #121b2e; --border: #22304d;
+      --text: #e8eefc; --muted: #9db0d6; --accent: #38bdf8;
+      --ok: #22c55e; --warn: #f59e0b; --bad: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+      padding: 24px; max-width: 1100px; margin-inline: auto;
+    }
+    h1, h2, h3 { margin: 0 0 10px; }
+    .top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      align-items: center; margin-bottom: 20px; padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .back {
+      color: var(--accent); text-decoration: none; font-size: 14px;
+      border: 1px solid var(--border); padding: 6px 12px; border-radius: 8px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px; margin-bottom: 18px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .tag {
+      display: inline-block; background: #1a2946; color: var(--accent);
+      border: 1px solid #2b4270; border-radius: 999px;
+      padding: 3px 10px; font-size: 12px; margin: 3px 3px 0 0;
+    }
+    .muted { color: var(--muted); font-size: 14px; }
+    form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 12px; }
+    input, select, textarea, button {
+      background: #0d1628; color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 9px 11px; font-family: inherit; font-size: 14px;
+    }
+    textarea { grid-column: 1 / -1; min-height: 60px; }
+    button {
+      background: var(--accent); color: #05111d; font-weight: 700; cursor: pointer; border: none;
+    }
+    button.sec { background: #1e2d4a; color: var(--text); border: 1px solid var(--border); }
+    button.del { background: transparent; color: var(--bad); border: 1px solid #4c1d24; padding: 4px 8px; font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 9px 8px; text-align: right; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <h1>Career OS — بورتفوليو ومتتبع التدريب التعاوني</h1>
+      <div class="muted">فيصل راكان | علوم الحاسب (الجامعة السعودية الإلكترونية) | مسار SAP Security &amp; GRC</div>
+    </div>
+    <a class="back" href="../index.html">العودة إلى Career OS Hub</a>
+  </div>
+
+  <!-- 1) هيكل البورتفوليو -->
+  <section class="card">
+    <h2>1) بورتفوليو الجاهزية للتدريب التعاوني (الرياض)</h2>
+    <p class="muted">مصمم لربط خبرتك العملية في <strong>الشركة السعودية للطاقة</strong> مع متطلبات الأمن السيبراني والحوكمة (GRC) ومفاهيم CompTIA Security+.</p>
+    <div class="grid">
+      <div class="card" style="margin:0;">
+        <h3>الملف التعريفي والأنظمة العملية</h3>
+        <p class="muted">خبرة 3 سنوات في دعم العملاء والعمليات الثنائية (عربي/إنجليزي) على أنظمة مؤسسية حقيقية:</p>
+        <div>
+          <span class="tag">SAP</span><span class="tag">Fiori</span><span class="tag">Cisco</span>
+          <span class="tag">FMS</span><span class="tag">IFS</span><span class="tag">UDS</span><span class="tag">C4C</span>
+        </div>
+      </div>
+      <div class="card" style="margin:0;">
+        <h3>مسار الأمن السيبراني والحوكمة (GRC)</h3>
+        <p class="muted">ربط المعرفة العملية بالضوابط السعودية والدولية:</p>
+        <div>
+          <span class="tag">CompTIA Security+</span><span class="tag">NCA ECC-2:2024</span>
+          <span class="tag">SDAIA PDPL</span><span class="tag">SAP Security &amp; GRC</span>
+          <span class="tag">IAM / SoD</span>
+        </div>
+      </div>
+      <div class="card" style="margin:0;">
+        <h3>مشاريع موثقة جاهزة للعرض</h3>
+        <ul class="muted" style="margin:6px 0 0; padding-right:18px;">
+          <li><strong>GRC-SecPlus-Academy:</strong> منصة مراجعة وتطبيق للضوابط وSecurity+.</li>
+          <li><strong>MADAR:</strong> منصة تعليمية متعددة اللغات مستضافة على GitHub Pages.</li>
+          <li><strong>مقترح مشروع تخرج/معمل:</strong> مصفوفة صلاحيات (SoD) ومراجعة وصول مبسطة لأنظمة SAP/Fiori.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) متتبع التقديم والمقابلات -->
+  <section class="card">
+    <h2>2) متتبع التقديم للتدريب التعاوني والمقابلات</h2>
+    <p class="muted">تُحفظ البيانات محلياً في متصفحك (localStorage) ويمكنك تصديرها كملف CSV في أي وقت.</p>
+
+    <form id="appForm">
+      <input id="company" placeholder="الجهة / الشركة (مثال: Aramco / SDAIA)" required />
+      <input id="role" placeholder="المسمى / المسار (مثال: GRC Co-op)" required />
+      <select id="track">
+        <option value="SAP Security & GRC">SAP Security & GRC</option>
+        <option value="GRC / Compliance">GRC / Compliance</option>
+        <option value="Cybersecurity / IAM">Cybersecurity / IAM</option>
+        <option value="AI / ML">AI / ML</option>
+      </select>
+      <select id="status">
+        <option value="مستهدف">مستهدف</option>
+        <option value="تم التقديم">تم التقديم</option>
+        <option value="تواصل أولي">تواصل أولي</option>
+        <option value="مقابلة">مقابلة</option>
+        <option value="عرض">عرض</option>
+        <option value="مرفوض">مرفوض</option>
+      </select>
+      <input id="date" type="date" />
+      <input id="fit" placeholder="نقطة المواءمة (مثال: خبرة SAP + ECC)" />
+      <textarea id="questions" placeholder="أسئلة المقابلة المتوقعة أو ملاحظات المتابعة..."></textarea>
+      <button type="submit">إضافة سجل</button>
+    </form>
+
+    <div class="actions">
+      <button type="button" class="sec" onclick="exportCSV()">تصدير CSV</button>
+      <button type="button" class="sec" onclick="clearAll()">مسح الكل</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>الجهة</th><th>الدور</th><th>المسار</th><th>الحالة</th>
+          <th>التاريخ</th><th>المواءمة</th><th>أسئلة / ملاحظات</th><th>إجراء</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <script>
+    const KEY = "studyhub_career_os_apps_v1";
+    const getApps = () => JSON.parse(localStorage.getItem(KEY) || "[]");
+    const saveApps = (apps) => localStorage.setItem(KEY, JSON.stringify(apps));
+
+    function render() {
+      const tbody = document.getElementById("rows");
+      const apps = getApps();
+      if (!apps.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="muted">لا توجد سجلات بعد — أضف أول جهة أعلاه.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = apps.map((a, i) => `
+        <tr>
+          <td><strong>${a.company}</strong></td>
+          <td>${a.role}</td>
+          <td>${a.track}</td>
+          <td>${a.status}</td>
+          <td>${a.date || "-"}</td>
+          <td>${a.fit || "-"}</td>
+          <td>${a.questions || "-"}</td>
+          <td><button class="del" onclick="removeApp(${i})">حذف</button></td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("appForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const apps = getApps();
+      apps.unshift({
+        company: document.getElementById("company").value.trim(),
+        role: document.getElementById("role").value.trim(),
+        track: document.getElementById("track").value,
+        status: document.getElementById("status").value,
+        date: document.getElementById("date").value,
+        fit: document.getElementById("fit").value.trim(),
+        questions: document.getElementById("questions").value.trim()
+      });
+      saveApps(apps);
+      e.target.reset();
+      render();
+    });
+
+    function removeApp(i) {
+      const apps = getApps();
+      apps.splice(i, 1);
+      saveApps(apps);
+      render();
+    }
+
+    function clearAll() {
+      if (confirm("هل تريد مسح جميع سجلات التقديم؟")) {
+        localStorage.removeItem(KEY);
+        render();
+      }
+    }
+
+    function exportCSV() {
+      const apps = getApps();
+      const headers = ["Company","Role","Track","Status","Date","GRC_SAP_Fit","Interview_Notes"];
+      const esc = (v) => `"${String(v || "").replace(/"/g, '""')}"`;
+      const csv = [headers.join(","), ...apps.map(a =>
+        [a.company, a.role, a.track, a.status, a.date, a.fit, a.questions].map(esc).join(",")
+      )].join("\n");
+      const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "coop_tracker_riyadh.csv"; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    render();
+  </script>
+  <script src="../firebase-config.js"></script>
+  <script type="module" src="../firebase-sync.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مركز مذاكرة الأمن السيبراني و SAP GRC</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8;
+    --accent: #38bdf8; --accent2: #10b981; --border: #334155;
+  }
+  * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif; }
+  body { background: var(--bg); color: var(--text); margin: 0; padding: 24px; line-height: 1.6; }
+  .container { max-width: 900px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 24px; padding: 20px; background: var(--card); border-radius: 14px; border: 1px solid var(--border); }
+  h1 { margin: 0 0 8px; font-size: 24px; color: var(--accent); }
+  p.sub { margin: 0; color: var(--muted); font-size: 14px; }
+  .progress-wrap { margin-top: 16px; background: #0f172a; border-radius: 99px; height: 14px; overflow: hidden; border: 1px solid var(--border); }
+  .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.3s; }
+  .progress-label { font-size: 13px; color: var(--accent2); margin-top: 6px; font-weight: bold; }
+  .section { background: var(--card); border-radius: 14px; padding: 20px; margin-bottom: 20px; border: 1px solid var(--border); }
+  .section h2 { margin: 0 0 12px; font-size: 19px; color: #facc15; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--border); }
+  .item:last-child { border-bottom: none; }
+  input[type="checkbox"] { width: 20px; height: 20px; margin-top: 4px; accent-color: var(--accent2); cursor: pointer; }
+  .item-content { flex: 1; }
+  .item-title { font-weight: bold; font-size: 15px; display: block; }
+  .item-links a { color: var(--accent); font-size: 13px; text-decoration: none; margin-left: 12px; }
+  .item-links a:hover { text-decoration: underline; }
+  textarea { width: 100%; min-height: 75px; margin-top: 12px; background: #0f172a; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 14px; resize: vertical; }
+  .btn-reset { background: #ef4444; color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>فهرس وتتبع المناهج الرسمية (Security+ & SAP GRC)</h1>
+    <p class="sub">مصادر أصلية كاملة • يُحفظ تقدمك وملاحظاتك تلقائياً في متصفحك</p>
+    <div class="progress-wrap"><div class="progress-bar" id="pBar"></div></div>
+    <div class="progress-label" id="pLabel">الإنجاز الكلي: 0%</div>
+  </header>
+
+  <div class="section">
+    <h2>1. مسار CompTIA Security+ (SY0-701)</h2>
+    <div id="sec-list"></div>
+    <textarea id="notes-sec" placeholder="اكتب هنا ملاحظاتك الخاصة ومفاهيمك التي فهمتها من Security+..."></textarea>
+  </div>
+
+  <div class="section">
+    <h2>2. مسار SAP Security & GRC</h2>
+    <div id="sap-list"></div>
+    <textarea id="notes-sap" placeholder="اكتب هنا ملاحظاتك وربطك مع أنظمة عملك (SAP, Fiori, C4C, FMS, IFS, UDS)..."></textarea>
+  </div>
+
+  <div style="text-align:center;">
+    <button class="btn-reset" onclick="resetAll()">إعادة تعيين التقدم</button>
+  </div>
+</div>
+
+<script>
+const secItems = [
+  { id: "s0", title: "تحميل ملف أهداف الاختبار الرسمي (SY0-701 Exam Objectives PDF)", links: [["الموقع الرسمي لـ CompTIA", "https://www.comptia.org/certifications/security"]] },
+  { id: "s1", title: "Domain 1: General Security Concepts (المفاهيم الأمنية العامة)", links: [["Professor Messer (YouTube)", "https://www.youtube.com/@professormesser"]] },
+  { id: "s2", title: "Domain 2: Threats, Vulnerabilities, and Mitigations (التهديدات والثغرات)", links: [["Professor Messer (YouTube)", "https://www.youtube.com/@professormesser"]] },
+  { id: "s3", title: "Domain 3: Security Architecture (المعمارية الأمنية)", links: [["Professor Messer (YouTube)", "https://www.youtube.com/@professormesser"]] },
+  { id: "s4", title: "Domain 4: Security Operations (العمليات الأمنية)", links: [["Professor Messer (YouTube)", "https://www.youtube.com/@professormesser"]] },
+  { id: "s5", title: "Domain 5: Security Program Management & Oversight (الحوكمة والـ GRC)", links: [["Professor Messer (YouTube)", "https://www.youtube.com/@professormesser"]] },
+  { id: "s6", title: "التطبيق العملي: مسار Pre Security & Cyber Security 101", links: [["TryHackMe", "https://tryhackme.com/paths"]] },
+  { id: "s7", title: "الاختبارات التجريبية الحقيقية (Jason Dion أو Professor Messer)", links: [["Udemy", "https://www.udemy.com/"]] }
+];
+
+const sapItems = [
+  { id: "p1", title: "التأسيس: Discovering SAP S/4HANA", links: [["SAP Learning", "https://learning.sap.com/"]] },
+  { id: "p2", title: "مفهوم الصلاحيات والأدوار: SAP Authorization Concept (SU01, PFCG, SUIM)", links: [["SAP Learning", "https://learning.sap.com/"]] },
+  { id: "p3", title: "الحوكمة وفصل المهام: SAP GRC Access Control & SoD", links: [["SAP Learning", "https://learning.sap.com/"]] },
+  { id: "p4", title: "تطبيق وربط عملي مع أنظمة السعودية للطاقة (SAP, Fiori, C4C, FMS, IFS, UDS)", links: [] }
+];
+
+function renderList(items, containerId) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = items.map(it => {
+    const checked = localStorage.getItem(it.id) === "true" ? "checked" : "";
+    const linksHtml = it.links.map(l => `<a href="${l[1]}" target="_blank">🔗 ${l[0]}</a>`).join("");
+    return `<div class="item">
+      <input type="checkbox" id="${it.id}" ${checked} onchange="toggle('${it.id}')">
+      <div class="item-content">
+        <span class="item-title">${it.title}</span>
+        <div class="item-links">${linksHtml}</div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function toggle(id) {
+  const cb = document.getElementById(id);
+  localStorage.setItem(id, cb.checked);
+  updateProgress();
+}
+
+function updateProgress() {
+  const all = [...secItems, ...sapItems];
+  const done = all.filter(it => localStorage.getItem(it.id) === "true").length;
+  const pct = Math.round((done / all.length) * 100);
+  document.getElementById("pBar").style.width = pct + "%";
+  document.getElementById("pLabel").textContent = `الإنجاز الكلي: ${pct}% (${done} من ${all.length})`;
+}
+
+["notes-sec", "notes-sap"].forEach(id => {
+  const ta = document.getElementById(id);
+  ta.value = localStorage.getItem(id) || "";
+  ta.addEventListener("input", () => localStorage.setItem(id, ta.value));
+});
+
+function resetAll() {
+  if (confirm("هل أنت متأكد من تصفير جميع علامات الإنجاز والملاحظات؟")) {
+    localStorage.clear();
+    location.reload();
+  }
+}
+
+renderList(secItems, "sec-list");
+renderList(sapItems, "sap-list");
+updateProgress();
+</script>
+
+<div style="margin:20px 0;"><a href="career-os.html" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#38bdf8;color:#05111d;font-weight:700;text-decoration:none;">بورتفوليو ومتتبع التدريب التعاوني (Career OS)</a></div>
+</body>
+</html>

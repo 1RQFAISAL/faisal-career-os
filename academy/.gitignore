@@ -1,0 +1,2 @@
+# Keep local PDFs private on Mac (never push copyrighted PDFs to public GitHub)
+books/*.pdf

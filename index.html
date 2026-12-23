@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Faisal Rakan — 2027 Master Career OS: Unified Hub for SAP Security & GRC (Energy Sector), CompTIA Security+, ISA/IEC 62443, IELTS C1 & AAIGP."
+    />
+    <meta name="theme-color" content="#0B0F19" />
+    <title>Faisal Career OS — 2027 Master Roadmap Hub</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2310B981'/%3E%3Cstop offset='0.5' stop-color='%230A6ED1'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23fff' font-family='Arial' font-weight='800' font-size='26'%3EFR%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070b14;
+        --bg-elev: #0d1424;
+        --card: #111827;
+        --card-hover: #162033;
+        --border: #1f2937;
+        --border-strong: #334155;
+        --text: #f8fafc;
+        --text-sec: #cbd5e1;
+        --muted: #94a3b8;
+        --t1: #10b981;
+        --t2: #0a6ed1;
+        --t3: #f59e0b;
+        --t4: #8b5cf6;
+        --cyan: #06b6d4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background-image:
+          radial-gradient(ellipse 65% 45% at 12% -5%, rgba(16, 185, 129, 0.14), transparent 70%),
+          radial-gradient(ellipse 55% 40% at 88% 0%, rgba(10, 110, 209, 0.16), transparent 68%),
+          radial-gradient(ellipse 50% 35% at 50% 100%, rgba(139, 92, 246, 0.1), transparent 70%);
+        background-attachment: fixed;
+      }
+
+      .font-mono {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+
+      .font-ar {
+        font-family: "IBM Plex Sans Arabic", "Inter", sans-serif;
+      }
+
+      .container {
+        max-width: 1220px;
+        margin: 0 auto;
+        padding: 28px 20px 84px;
+      }
+
+      /* Topbar */
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .brand-mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--t1), var(--t2), var(--t4));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 15px;
+        color: #ffffff;
+        box-shadow: 0 8px 24px -8px rgba(16, 185, 129, 0.5);
+      }
+
+      .brand-title {
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-sub {
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .sync-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--card);
+        color: var(--text);
+        border: 1px solid var(--border-strong);
+        border-radius: 999px;
+        padding: 8px 14px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: border-color 0.2s, transform 0.15s;
+      }
+
+      .sync-btn:hover {
+        border-color: var(--t1);
+        transform: translateY(-1px);
+      }
+
+      /* Profile Hero */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, rgba(17, 24, 39, 0.96) 0%, rgba(13, 20, 36, 0.92) 100%);
+        border: 1px solid rgba(16, 185, 129, 0.3);
+        border-radius: 22px;
+        padding: 28px;
+        margin-bottom: 28px;
+        box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.7);
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.08) 1px, transparent 0);
+        background-size: 22px 22px;
+        pointer-events: none;
+      }
+
+      .hero-inner {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .hero-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--t1);
+        background: rgba(16, 185, 129, 0.12);
+        border: 1px solid rgba(16, 185, 129, 0.3);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+
+      .hero h1 {
+        margin: 0 0 8px;
+        font-size: clamp(24px, 3.2vw, 34px);
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+      }
+
+      .hero-role {
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--cyan);
+        margin-bottom: 6px;
+      }
+
+      .hero-meta {
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      .hero-ar {
+        font-size: 13.5px;
+        color: var(--text-sec);
+        margin-top: 10px;
+      }
+
+      .stack-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        max-width: 360px;
+        justify-content: flex-end;
+      }
+
+      .pill {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-sec);
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid var(--border-strong);
+        padding: 5px 10px;
+        border-radius: 8px;
+      }
+
+      /* Section Header */
+      .section-head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+      }
+
+      .section-title {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+      }
+
+      .section-sub {
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      /* 3 Module Cards */
+      .modules-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 16px;
+        margin-bottom: 32px;
+      }
+
+      .module-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 18px;
+        text-decoration: none;
+        color: inherit;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 22px;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      }
+
+      .module-card:hover {
+        transform: translateY(-3px);
+        background: var(--card-hover);
+        border-color: var(--card-accent, var(--t1));
+        box-shadow: 0 18px 40px -20px var(--card-glow, rgba(16, 185, 129, 0.45));
+      }
+
+      .mod-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      .mod-badge {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10.5px;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        color: var(--card-accent, var(--t1));
+        background: color-mix(in srgb, var(--card-accent, var(--t1)) 14%, transparent);
+        border: 1px solid color-mix(in srgb, var(--card-accent, var(--t1)) 36%, transparent);
+      }
+
+      .mod-path {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .mod-title {
+        font-size: 19px;
+        font-weight: 800;
+        margin: 0 0 4px;
+        letter-spacing: -0.015em;
+      }
+
+      .mod-ar {
+        font-size: 12.5px;
+        color: var(--card-accent, var(--t1));
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .mod-desc {
+        font-size: 13px;
+        color: var(--text-sec);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      .mod-foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+      }
+
+      .mod-stat {
+        font-family: "JetBrains Mono", monospace;
+        color: var(--muted);
+        font-size: 11.5px;
+      }
+
+      .mod-cta {
+        font-weight: 700;
+        color: var(--card-accent, var(--t1));
+      }
+
+      /* 4-Step Sequential Roadmap */
+      .roadmap-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 14px;
+        margin-bottom: 28px;
+      }
+
+      .step-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--step-color, var(--t1));
+        border-radius: 16px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .step-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .step-num {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10.5px;
+        font-weight: 800;
+        color: #fff;
+        background: var(--step-color, var(--t1));
+        padding: 3px 9px;
+        border-radius: 999px;
+      }
+
+      .step-tag {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--step-color, var(--t1));
+      }
+
+      .step-title {
+        font-size: 15px;
+        font-weight: 800;
+        margin: 8px 0 3px;
+      }
+
+      .step-ar {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .step-desc {
+        font-size: 12.2px;
+        color: var(--text-sec);
+        line-height: 1.55;
+        margin: 0;
+      }
+
+      .step-progress {
+        height: 6px;
+        background: var(--bg-elev);
+        border-radius: 999px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+      }
+
+      .step-progress-bar {
+        height: 100%;
+        width: 0%;
+        background: var(--step-color, var(--t1));
+        border-radius: 999px;
+        transition: width 0.5s ease;
+      }
+
+      /* Footer Note */
+      .footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 640px) {
+        .stack-pills {
+          justify-content: flex-start;
+        }
+        .hero {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">FR</div>
+          <div>
+            <div class="brand-title">Faisal Career OS</div>
+            <div class="brand-sub font-mono">Unified GitHub Pages Hub · Auto Cloud Sync</div>
+          </div>
+        </div>
+        <button class="sync-btn" id="hub-sync-btn" type="button">
+          <span id="hub-sync-dot" style="width:8px;height:8px;border-radius:999px;background:#f59e0b;display:inline-block;"></span>
+          <span id="hub-sync-label">Offline Cache</span>
+        </button>
+      </header>
+
+      <!-- Profile Hero Banner -->
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-kicker font-mono">2027 Master Career Roadmap · Non-Coding Track</div>
+            <h1>Faisal Rakan</h1>
+            <div class="hero-role">SAP Security &amp; GRC Specialist — Energy Sector</div>
+            <div class="hero-meta font-mono">
+              Experience: 3→4 Years @ Saudi Electricity Co. &nbsp;|&nbsp; Graduation: Late 2027
+            </div>
+            <div class="hero-ar font-ar" dir="rtl">
+              منصة موحّدة تجمع الأكاديمية التنفيذية ومختبر المحاكاة التفاعلي ومتتبع التقديم والتوظيف مع مزامنة سحابية تلقائية عبر Google وFirestore.
+            </div>
+          </div>
+
+          <div class="stack-pills">
+            <span class="pill">SAP</span>
+            <span class="pill">Fiori</span>
+            <span class="pill">C4C</span>
+            <span class="pill">FMS</span>
+            <span class="pill">CISCO</span>
+            <span class="pill">IFS</span>
+            <span class="pill">UDS</span>
+            <span class="pill">NCA OTCC</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Unified Modules -->
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Unified Career OS Modules</h2>
+          <div class="section-sub">All 3 tools share one origin and automatically sync progress in the background.</div>
+        </div>
+        <div class="section-sub font-ar" dir="rtl">الأدوات الثلاث مجمّعة في رابط واحد ومربوطة بالمزامنة التلقائية</div>
+      </div>
+
+      <section class="modules-grid">
+        <a class="module-card" href="./lab/" style="--card-accent:#10b981;--card-glow:rgba(16,185,129,0.45);">
+          <div>
+            <div class="mod-top">
+              <span class="mod-badge">MODULE 01 · LAB</span>
+              <span class="mod-path">./lab/</span>
+            </div>
+            <h3 class="mod-title">CyberSAP Academy Pro</h3>
+            <div class="mod-ar font-ar" dir="rtl">الشرح الثنائي والمحاكي ومختبرات PBQ / SAP</div>
+            <p class="mod-desc">
+              Bilingual split-view lessons (SY0-701, SAP C_SEC &amp; GRC, ISA/IEC 62443, IELTS C1 &amp; AAIGP),
+              22h 52m synced video &amp; 118 original slides, 8 Master Curricula, 8 interactive labs, and 60-question exam simulator.
+            </p>
+          </div>
+          <div class="mod-foot">
+            <span class="mod-stat" id="stat-lab">Loading progress…</span>
+            <span class="mod-cta">Open Lab →</span>
+          </div>
+        </a>
+
+        <a class="module-card" href="./academy/" style="--card-accent:#0a6ed1;--card-glow:rgba(10,110,209,0.45);">
+          <div>
+            <div class="mod-top">
+              <span class="mod-badge">MODULE 02 · ACADEMY</span>
+              <span class="mod-path">./academy/</span>
+            </div>
+            <h3 class="mod-title">Sec+ &amp; GRC Executive Academy</h3>
+            <div class="mod-ar font-ar" dir="rtl">الأكاديمية التنفيذية ومكتبة الكتب والضوابط</div>
+            <p class="mod-desc">
+              Deep GRC Workspace (Risk Register, NCA ECC/OTCC, SDAIA PDPL), Policy Generator, 500-question exam bank,
+              offline PDF library (NIST, NCA, SAMA, PDPL), and executive study volumes.
+            </p>
+          </div>
+          <div class="mod-foot">
+            <span class="mod-stat" id="stat-academy">19 Local PDFs Ready</span>
+            <span class="mod-cta">Open Academy →</span>
+          </div>
+        </a>
+
+        <a class="module-card" href="./studyhub/" style="--card-accent:#8b5cf6;--card-glow:rgba(139,92,246,0.45);">
+          <div>
+            <div class="mod-top">
+              <span class="mod-badge">MODULE 03 · STUDYHUB</span>
+              <span class="mod-path">./studyhub/</span>
+            </div>
+            <h3 class="mod-title">StudyHub &amp; Career OS Tracker</h3>
+            <div class="mod-ar font-ar" dir="rtl">بورتفوليو الجاهزية ومتتبع التقديم والمقابلات</div>
+            <p class="mod-desc">
+              Riyadh Co-op &amp; target-company application tracker, interview notes, SAP &amp; GRC fit mapping,
+              and portfolio showcase linking directly to your live GitHub Pages ecosystem.
+            </p>
+          </div>
+          <div class="mod-foot">
+            <span class="mod-stat" id="stat-studyhub">Loading applications…</span>
+            <span class="mod-cta">Open StudyHub →</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- 4-Step Sequential Roadmap -->
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">4-Step Sequential 2027 Master Roadmap</h2>
+          <div class="section-sub">Energy Sector SAP Security &amp; GRC Specialist (Non-Coding Path)</div>
+        </div>
+        <div class="section-sub font-ar" dir="rtl">المسار المتسلسل: 1 ← 2 ← 3 ← 4</div>
+      </div>
+
+      <section class="roadmap-grid">
+        <article class="step-card" style="--step-color:var(--t1);">
+          <div>
+            <div class="step-head">
+              <span class="step-num">TRACK 1</span>
+              <span class="step-tag">Immediate Priority</span>
+            </div>
+            <h3 class="step-title">CompTIA Security+ (SY0-701)</h3>
+            <div class="step-ar font-ar" dir="rtl">التأسيس الأمني</div>
+            <p class="step-desc">
+              Security fundamentals, risk management, network security, cryptography, security operations &amp; IAM.
+            </p>
+          </div>
+          <div>
+            <div class="mod-stat" id="rm-t1" style="margin-bottom:6px;">0% complete</div>
+            <div class="step-progress"><div class="step-progress-bar" id="bar-t1"></div></div>
+          </div>
+        </article>
+
+        <article class="step-card" style="--step-color:var(--t2);">
+          <div>
+            <div class="step-head">
+              <span class="step-num">TRACK 2</span>
+              <span class="step-tag">Enterprise Strength</span>
+            </div>
+            <h3 class="step-title">SAP Security (C_SEC) &amp; GRC</h3>
+            <div class="step-ar font-ar" dir="rtl">أمان SAP وحوكمة الوصول</div>
+            <p class="step-desc">
+              SAP Authorization, Access Control, SoD matrix, user roles, audit compliance (SAP, Fiori, C4C, FMS, CISCO, IFS, UDS).
+            </p>
+          </div>
+          <div>
+            <div class="mod-stat" id="rm-t2" style="margin-bottom:6px;">0% complete</div>
+            <div class="step-progress"><div class="step-progress-bar" id="bar-t2"></div></div>
+          </div>
+        </article>
+
+        <article class="step-card" style="--step-color:var(--t3);">
+          <div>
+            <div class="step-head">
+              <span class="step-num">TRACK 3</span>
+              <span class="step-tag">Energy &amp; OT GRC Edge</span>
+            </div>
+            <h3 class="step-title">ISA/IEC 62443 Specialist</h3>
+            <div class="step-ar font-ar" dir="rtl">حوكمة OT ومواءمة NCA OTCC</div>
+            <p class="step-desc">
+              Industrial Automation &amp; Control Systems (IACS) governance, Purdue Model, risk assessment &amp; Saudi NCA OTCC compliance.
+            </p>
+          </div>
+          <div>
+            <div class="mod-stat" id="rm-t3" style="margin-bottom:6px;">0% complete</div>
+            <div class="step-progress"><div class="step-progress-bar" id="bar-t3"></div></div>
+          </div>
+        </article>
+
+        <article class="step-card" style="--step-color:var(--t4);">
+          <div>
+            <div class="step-head">
+              <span class="step-num">TRACK 4</span>
+              <span class="step-tag">Global &amp; AI Governance</span>
+            </div>
+            <h3 class="step-title">IELTS (C1) &amp; AAIGP</h3>
+            <div class="step-ar font-ar" dir="rtl">الإنجليزية التنفيذية وحوكمة AI</div>
+            <p class="step-desc">
+              Executive English Band 7.5–8.0 paired with Agentic AI Governance (NIST AI RMF, ISO 42001, EU AI Act &amp; SDAIA AI Ethics).
+            </p>
+          </div>
+          <div>
+            <div class="mod-stat" id="rm-t4" style="margin-bottom:6px;">0% complete</div>
+            <div class="step-progress"><div class="step-progress-bar" id="bar-t4"></div></div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <span>Faisal Rakan · 2027 Master Career OS · GitHub Pages Ready</span>
+        <span class="font-mono">Offline-first localStorage cache · Automatic Firestore sync</span>
+      </footer>
+    </div>
+
+    <script src="./firebase-config.js"></script>
+    <script type="module" src="./firebase-sync.js"></script>
+    <script>
+      function hydrateStats() {
+        // 1. CyberSAP Academy Lab stats
+        try {
+          const raw = JSON.parse(localStorage.getItem("cybersap-academy-v1") || "{}");
+          const comp = raw.completedLessons || {};
+          const doneIds = Object.keys(comp);
+          const exams = Array.isArray(raw.examHistory) ? raw.examHistory.length : 0;
+          document.getElementById("stat-lab").textContent =
+            doneIds.length + " lessons · " + exams + " exams";
+
+          // Estimate per-track progress from known lesson id prefixes
+          const tracks = [
+            { id: "t1", prefix: "sp-", total: 16 },
+            { id: "t2", prefix: ["ss-", "bt-"], total: 12 },
+            { id: "t3", prefix: "ot-", total: 4 },
+            { id: "t4", prefix: "ga-", total: 4 },
+          ];
+          tracks.forEach((t) => {
+            const count = doneIds.filter((id) =>
+              Array.isArray(t.prefix)
+                ? t.prefix.some((p) => id.startsWith(p))
+                : id.startsWith(t.prefix)
+            ).length;
+            const pct = Math.min(100, Math.round((count / t.total) * 100));
+            const label = document.getElementById("rm-" + t.id);
+            const bar = document.getElementById("bar-" + t.id);
+            if (label) label.textContent = count + "/" + t.total + " lessons (" + pct + "%)";
+            if (bar) bar.style.width = pct + "%";
+          });
+        } catch (e) {}
+
+        // 2. StudyHub applications count
+        try {
+          const apps = JSON.parse(localStorage.getItem("studyhub_career_os_apps_v1") || "[]");
+          document.getElementById("stat-studyhub").textContent =
+            apps.length + " tracked application" + (apps.length === 1 ? "" : "s");
+        } catch (e) {}
+      }
+
+      hydrateStats();
+      window.addEventListener("faisal-cloud-sync-applied", hydrateStats);
+
+      // Bind topbar sync button to FirebaseCloudSync
+      const btn = document.getElementById("hub-sync-btn");
+      const dot = document.getElementById("hub-sync-dot");
+      const lbl = document.getElementById("hub-sync-label");
+
+      function updateTopSyncUI(st) {
+        if (!st.configured) {
+          dot.style.background = "#f59e0b";
+          lbl.textContent = "Offline Cache · Setup Sync";
+        } else if (st.status === "signed_out") {
+          dot.style.background = "#38bdf8";
+          lbl.textContent = "Sign in with Google";
+        } else if (st.status === "syncing") {
+          dot.style.background = "#f59e0b";
+          lbl.textContent = "Syncing…";
+        } else if (st.status === "synced") {
+          dot.style.background = "#10b981";
+          lbl.textContent = "Synced · " + (st.user?.displayName?.split(" ")[0] || "Cloud");
+        } else if (st.status === "offline_cached") {
+          dot.style.background = "#f59e0b";
+          lbl.textContent = "Offline Cache";
+        } else if (st.status === "error") {
+          dot.style.background = "#ef4444";
+          lbl.textContent = "Sync Error";
+        }
+      }
+
+      btn.addEventListener("click", () => {
+        if (window.FaisalCloudSync) {
+          const st = window.FaisalCloudSync.getState();
+          if (!st.configured) {
+            alert("Paste your Firebase Web App config into firebase-config.js to enable automatic Google Sign-In & Firestore sync.");
+          } else if (!st.user) {
+            window.FaisalCloudSync.signIn();
+          } else {
+            window.FaisalCloudSync.syncNow();
+          }
+        }
+      });
+
+      const pollBridge = setInterval(() => {
+        if (window.FaisalCloudSync) {
+          clearInterval(pollBridge);
+          window.FaisalCloudSync.subscribe(updateTopSyncUI);
+        }
+      }, 100);
+    </script>
+  </body>
+</html>
