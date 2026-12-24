@@ -9,7 +9,7 @@
   if (window.__EL_WIDGET_MOUNTED__) return;
   window.__EL_WIDGET_MOUNTED__ = true;
 
-  const ENDPOINT = 'https://us-central1-faisal-career-os.cloudfunctions.net/getElevenLabsSignedUrl';
+  const ENDPOINT = 'https://faisal-elevenlabs-auth.vercel.app/api/elevenlabs-signed-url';
   const MODEL_ID = 'eleven_flash_v2_5';
   const LANGS = [
     {

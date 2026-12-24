@@ -23,7 +23,7 @@ export interface ElevenLabsVoiceAssistantProps {
 }
 
 const DEFAULT_ENDPOINT =
-  "https://us-central1-faisal-career-os.cloudfunctions.net/getElevenLabsSignedUrl";
+  "https://faisal-elevenlabs-auth.vercel.app/api/elevenlabs-signed-url";
 
 const STATUS_LABELS: Record<VoiceSessionStatus, string> = {
   idle: "جاهز للبدء",
