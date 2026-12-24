@@ -1,6 +1,6 @@
 import { onRequest } from "firebase-functions/v2/https";
 import { defineSecret } from "firebase-functions/v2/params";
-import { logger } from "firebase-functions";
+import * as logger from "firebase-functions/logger";
 
 const ELEVENLABS_API_KEY = defineSecret("ELEVENLABS_API_KEY");
 const ELEVENLABS_AGENT_ID = defineSecret("ELEVENLABS_AGENT_ID");
