@@ -1,0 +1,7 @@
+name = "faisal-elevenlabs-auth"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Store secrets securely with:
+#   npx wrangler secret put ELEVENLABS_API_KEY
+#   npx wrangler secret put ELEVENLABS_AGENT_ID
